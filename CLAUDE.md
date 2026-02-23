@@ -1,16 +1,21 @@
 # Claude Code Plugins Repository
 
-このリポジトリは Claude Code プラグインの開発・管理用モノレポです。
+Claude Code プラグインを開発・管理するモノレポ。新規プラグインの作成、テスト、配布を効率化する。
 
 ## ディレクトリ構成
 
 - `plugins/` - 全プラグイン格納先（各プラグインがサブディレクトリ）
-- `_template/` - 新規プラグインの雛形
+- `_template/` - 新規プラグイン雛形
+- `.claude/commands/` - リポジトリ管理用スラッシュコマンド
+
+## プラグイン一覧
+
+- `plugins/context-engineering/` - コンテキスト構造の設計・構築・レビュー
 
 ## ルール
 
 ### 命名規則
-- プラグインディレクトリ名は **kebab-case** を使用する（例: `my-awesome-plugin`）
+- プラグインディレクトリ名は **kebab-case**（例: `my-awesome-plugin`）
 
 ### 必須ファイル
 各プラグインには以下が必須:
@@ -29,17 +34,10 @@
 }
 ```
 
-### 新規プラグイン作成手順
-1. `_template/` を `plugins/<plugin-name>/` にコピーする
-2. `plugin.json` の `PLUGIN_NAME` と `PLUGIN_DESCRIPTION` を書き換える
-3. `README.md` の `PLUGIN_NAME` と `PLUGIN_DESCRIPTION` を書き換える
-4. 必要なコンポーネント（commands, agents, skills, hooks）を実装する
-5. ルートの `README.md` のプラグイン一覧テーブルに追記する
-
-### テスト方法
-```bash
-claude --plugin-dir ./plugins/<plugin-name>
-```
+### 作成・テスト手順
+README.md の「Usage」セクションを参照。
 
 ### README.md 更新ルール
-プラグインを追加・削除した場合、ルートの `README.md` にあるプラグイン一覧テーブルを必ず更新すること。
+プラグインを追加・削除した場合:
+1. ルートの `README.md` のプラグイン一覧テーブルを更新
+2. この CLAUDE.md の「プラグイン一覧」セクションも更新

@@ -1,0 +1,8 @@
+{
+  "name": "context-engineering",
+  "description": "Claude Codeプロジェクトのコンテキスト構造を設計・構築・レビューするスキル",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tomoki Ishimine"
+  }
+}
